@@ -1,8 +1,8 @@
 # Orders Platform
 
-A backend portfolio project built with **Java 21 and Spring Boot 3**: an orders platform that grows, step by step, from a well-structured REST API into event-driven microservices.
+A backend portfolio project built with **Java 21 and Spring Boot 4**: an orders platform that grows, step by step, from a well-structured REST API into event-driven microservices.
 
-> 🚧 Work in progress — built in public during an intensive phase from 21 December 2026 to 6 January 2027. Each roadmap item is checked only when the code is committed and tested.
+> ðŸš§ Work in progress â€” built in public during an intensive phase from 21 December 2026 to 6 January 2027. Each roadmap item is checked only when the code is committed and tested.
 
 ## What it will do
 
@@ -16,7 +16,7 @@ A backend portfolio project built with **Java 21 and Spring Boot 3**: an orders 
 
 | Area | Technology |
 | --- | --- |
-| Language / framework | Java 21, Spring Boot 3, Spring Framework 6 |
+| Language / framework | Java 21, Spring Boot 4, Spring Framework 7 |
 | Data | PostgreSQL, Spring Data JPA / Hibernate |
 | Security | Spring Security, JWT, OAuth2 / OpenID Connect |
 | Microservices | Spring Cloud Config, Eureka, Spring Cloud Gateway, Resilience4j |
@@ -36,7 +36,7 @@ A backend portfolio project built with **Java 21 and Spring Boot 3**: an orders 
 - [ ] Docker Compose for the full local stack
 - [ ] Split into microservices: Config Server, Eureka, API Gateway
 - [ ] Resilience patterns with Resilience4j (circuit breaker, retries)
-- [ ] Event-driven flow with Kafka (e.g. `OrderCreated` → notification)
+- [ ] Event-driven flow with Kafka (e.g. `OrderCreated` â†’ notification)
 - [ ] Hexagonal architecture in one service
 - [ ] Basic observability: metrics and dashboards
 - [ ] Kubernetes deployment with Helm and CI with GitHub Actions
@@ -76,6 +76,6 @@ Decisions are documented here as they are made, with the trade-offs considered:
 
 ## Author
 
-**Mohamed El Karkri Izquierdo** — Computer Engineering graduate (Universidad de Jaén), backend developer focused on Java and Spring Boot.
+**Mohamed El Karkri Izquierdo** â€” Computer Engineering graduate (Universidad de JaÃ©n), backend developer focused on Java and Spring Boot.
 
 - LinkedIn: https://www.linkedin.com/in/mohamed-el-karkri-izquierdo-9a43211a4
