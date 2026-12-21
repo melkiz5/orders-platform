@@ -62,7 +62,7 @@ Requirements: JDK 21, Docker.
 ```bash
 git clone https://github.com/melkiz5/orders-platform.git
 cd orders-platform
-docker compose up -d   # PostgreSQL and supporting services
+docker compose up -d   # PostgreSQL and supporting service
 ./mvnw spring-boot:run
 ```
 
